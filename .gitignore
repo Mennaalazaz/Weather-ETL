@@ -1,0 +1,23 @@
+# Secrets (API key, DB password)
+.env
+
+# Logs and generated data
+logs/
+*.log
+data/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime lock created by run_once.sh
+.weather_etl.lock/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
