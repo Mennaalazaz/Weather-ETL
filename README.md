@@ -77,7 +77,7 @@ Weather_ETL/
 ├── run_once.sh          # Scheduled-run wrapper with a lock to prevent overlap
 ├── requirements.txt     # Python dependencies
 ├── pytest.ini           # Test configuration
-├── .env                 # Your settings and secrets (never commit this)
+├── .env                 # settings and secrets
 ├── sql/                 # Database creation script and analysis queries
 ├── data/                # Raw JSON, transformed CSV, rejected records
 ├── logs/                # etl.log
